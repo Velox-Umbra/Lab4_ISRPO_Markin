@@ -1,0 +1,14 @@
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\bin\Debug\net9.0\server.exe
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\bin\Debug\net9.0\server.deps.json
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\bin\Debug\net9.0\server.runtimeconfig.json
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\bin\Debug\net9.0\server.dll
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\bin\Debug\net9.0\server.pdb
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.AssemblyInfoInputs.cache
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.AssemblyInfo.cs
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.csproj.CoreCompileInputs.cache
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.dll
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\refint\server.dll
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.pdb
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.genruntimeconfig.cache
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\ref\server.dll
