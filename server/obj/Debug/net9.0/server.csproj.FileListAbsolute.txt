@@ -12,3 +12,4 @@ C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\refint\server
 C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.pdb
 C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.genruntimeconfig.cache
 C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\ref\server.dll
+C:\Users\abyss\Documents\Lab4_ISRPO_Markin\server\obj\Debug\net9.0\server.sourcelink.json
