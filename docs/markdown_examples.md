@@ -50,7 +50,7 @@
 ### Блок кода
 
 Обычный блок кода:
-```
+```bash
 git status
 ```
 ### Таблица
@@ -61,7 +61,7 @@ git status
 
 ### Картинка из папки repo/
 
-![alt](../repo/browser_FIO.png)
+![alt](../repo/browser_Markin.png)
 
 ### Ссылки
 [Внешняя ссылка](https://youtu.be/dQw4w9WgXcQ?si=po7DqeAngbeW6WWC)
